@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行政处罚快速办理程序 — 法条与规定汇编</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --surface-alt: #f4f3ef;
+  --text: #1a1a1a;
+  --text-secondary: #5c5c5c;
+  --text-muted: #8a8a8a;
+  --border: #e0ded8;
+  --border-light: #edebe5;
+  --accent: #8b1a1a;
+  --accent-light: #c43e3e;
+  --gold: #b8860b;
+  --blue: #1e405e;
+  --blue-light: #e8f0f8;
+  --green: #2d5a3d;
+  --green-light: #eaf4ed;
+  --orange: #a0521e;
+  --orange-light: #fdf3ea;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md: 0 2px 8px rgba(0,0,0,0.08);
+  --shadow-lg: 0 4px 20px rgba(0,0,0,0.1);
+  --font-serif: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  --font-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Menlo', monospace;
+  --max-width: 1280px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Header ── */
+header {
+  background: var(--surface);
+  border-bottom: 3px solid var(--accent);
+  padding: 48px 0 40px;
+  text-align: center;
+  position: relative;
+}
+header::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
+header h1 {
+  font-family: var(--font-serif);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+}
+header .subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+header .meta {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+header .meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ── Container ── */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+/* ── Section headings ── */
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 48px 0 4px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-title .num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px; height: 36px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-family: var(--font-sans);
+  flex-shrink: 0;
+}
+.section-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+  max-width: 720px;
+}
+
+/* ── Tabs ── */
+.tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 24px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tab-btn {
+  padding: 12px 24px;
+  border: none;
+  background: none;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.2s, border-color 0.2s;
+  white-space: nowrap;
+}
+.tab-btn:hover { color: var(--text); }
+.tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
+.tab-panel { display: none; animation: fadeIn 0.3s ease; }
+.tab-panel.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ── Cards ── */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.card-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.badge-law { background: var(--orange-light); color: var(--orange); }
+.badge-dept { background: var(--blue-light); color: var(--blue); }
+.badge-local { background: var(--green-light); color: var(--green); }
+
+/* ── Tables ── */
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 24px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  min-width: 800px;
+}
+thead th {
+  background: #1a1a1a;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  text-align: left;
+  padding: 14px 16px;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+thead th:first-child { border-radius: var(--radius) 0 0 0; }
+thead th:last-child { border-radius: 0 var(--radius) 0 0; }
+tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-light);
+  vertical-align: top;
+  line-height: 1.6;
+}
+tbody tr:nth-child(even) { background: var(--surface-alt); }
+tbody tr:hover { background: #fef9e8; }
+.article-num {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.article-text {
+  font-family: var(--font-serif);
+  color: var(--text);
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+.source-link {
+  color: var(--blue);
+  font-size: 0.8rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+.source-link:hover { color: var(--accent-light); }
+
+/* ── Highlight cells ── */
+.hl-time { color: var(--accent); font-weight: 700; }
+.hl-condition { background: #fffde8; }
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin: 2px;
+}
+.tag-yes { background: #d4edda; color: #155724; }
+.tag-no { background: #f8d7da; color: #721c24; }
+.tag-warn { background: #fff3cd; color: #856404; }
+
+/* ── Flowchart ── */
+.flowchart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 32px 0;
+  overflow-x: auto;
+}
+.flow-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.flow-node {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px 24px;
+  min-width: 180px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s;
+  cursor: pointer;
+  position: relative;
+}
+.flow-node:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+.flow-node.start {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  font-weight: 700;
+  font-size: 1rem;
+}
+.flow-node.decision {
+  border-color: var(--gold);
+  border-style: dashed;
+  background: #fffef5;
+}
+.flow-node.procedure {
+  border-color: var(--blue);
+}
+.flow-node.end {
+  background: var(--green);
+  color: #fff;
+  border-color: var(--green);
+}
+.flow-node-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+}
+.flow-node-desc {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+.flow-node.start .flow-node-desc,
+.flow-node.end .flow-node-desc { color: rgba(255,255,255,0.8); }
+
+.flow-arrow-v {
+  width: 2px;
+  height: 36px;
+  background: var(--text-muted);
+  position: relative;
+  flex-shrink: 0;
+}
+.flow-arrow-v::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 8px solid var(--text-muted);
+}
+.flow-arrow-h {
+  height: 2px;
+  width: 48px;
+  background: var(--text-muted);
+  position: relative;
+  flex-shrink: 0;
+}
+.flow-arrow-h::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-left: 8px solid var(--text-muted);
+}
+.flow-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 0 12px;
+  white-space: nowrap;
+}
+.flow-split {
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.flow-branch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+.flow-branch-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+/* ── Legend ── */
+.legend {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 16px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 24px;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+.legend-swatch {
+  width: 20px; height: 20px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+/* ── Comparison table ── */
+.comparison-table thead th {
+  background: #2c2c2c;
+}
+.comparison-table tbody td:first-child {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.comparison-table .check { color: var(--green); font-weight: 700; }
+.comparison-table .cross { color: #c00; }
+.comparison-table .limited { color: var(--orange); }
+
+/* ── Footnote / Source ── */
+.footnotes {
+  margin-top: 48px;
+  padding: 24px 32px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+.footnotes h4 {
+  font-family: var(--font-serif);
+  color: var(--text);
+  margin-bottom: 12px;
+}
+.footnotes ol { padding-left: 20px; }
+.footnotes a { color: var(--blue); }
+
+/* ── Footer ── */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  border-top: 1px solid var(--border);
+  margin-top: 48px;
+}
+
+/* ── Collapsible ── */
+.collapsible-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+  padding: 8px 0;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+.collapsible-toggle .arrow {
+  transition: transform 0.2s;
+  font-size: 0.7rem;
+}
+.collapsible-toggle.open .arrow { transform: rotate(90deg); }
+.collapsible-content { display: none; }
+.collapsible-content.open { display: block; }
+
+/* ── Print ── */
+@media print {
+  body { background: #fff; }
+  header { padding: 24px 0; }
+  .card { box-shadow: none; break-inside: avoid; }
+  .flowchart { break-inside: avoid; }
+  thead th { background: #333 !important; color: #fff !important; -webkit-print-color-adjust: exact; }
+  .tab-panel { display: block !important; }
+  .tabs { display: none; }
+}
+
+/* ── Mobile ── */
+@media (max-width: 700px) {
+  header h1 { font-size: 1.4rem; }
+  .card { padding: 16px 20px; }
+  .flow-split { flex-direction: column; align-items: center; gap: 24px; }
+  table { font-size: 0.8rem; }
+  .flow-node { min-width: 140px; padding: 12px 16px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════ HEADER ═══════════════ -->
+<header>
+  <h1>行政处罚快速办理程序</h1>
+  <p class="subtitle">法律依据 · 程序规则 · 部门规定 汇编</p>
+  <div class="meta">
+    <span>📅 更新至 2024年10月</span>
+    <span>📚 来源：全国人大 · 公安部 · 各地行政机关</span>
+    <span>⚖️ 现行有效</span>
+  </div>
+</header>
+
+<div class="container">
+
+<!-- ═══════════════ SECTION 0: 法律框架总览 ═══════════════ -->
+<div class="section-title"><span class="num">总</span>法律框架总览</div>
+<p class="section-desc">
+  行政处罚快速办理程序（亦称"简案快办"）的法律渊源包括三个层级：上位法《行政处罚法》确立原则框架，
+  部门规章《公安机关办理行政案件程序规定》创设具体制度，各地行政机关制定实施细则。
+  以下按层级逐一列明，均标官方来源。
+</p>
+
+<div class="card">
+  <div class="card-header">
+    <div class="card-title">📐 法律层级结构</div>
+  </div>
+  <svg viewBox="0 0 800 200" style="width:100%;max-width:800px;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+    <!-- Layer 1 -->
+    <rect x="150" y="10" width="500" height="44" rx="8" fill="#8b1a1a"/>
+    <text x="400" y="38" text-anchor="middle" fill="#fff" font-family="'Noto Sans SC',sans-serif" font-size="15" font-weight="700">《中华人民共和国行政处罚法》（2021修订）— 全国人大常委会</text>
+    <!-- arrow 1→2 -->
+    <line x1="400" y1="54" x2="400" y2="72" stroke="#8b1a1a" stroke-width="1.5"/>
+    <polygon points="394,70 400,82 406,70" fill="#8b1a1a"/>
+    <!-- Layer 2 -->
+    <rect x="150" y="82" width="500" height="44" rx="8" fill="#1e405e"/>
+    <text x="400" y="110" text-anchor="middle" fill="#fff" font-family="'Noto Sans SC',sans-serif" font-size="15" font-weight="700">《公安机关办理行政案件程序规定》第40-48条 — 公安部</text>
+    <!-- arrow 2→3 -->
+    <line x1="400" y1="126" x2="400" y2="144" stroke="#1e405e" stroke-width="1.5"/>
+    <polygon points="394,142 400,154 406,142" fill="#1e405e"/>
+    <!-- Layer 3 -->
+    <rect x="60" y="154" width="220" height="36" rx="6" fill="#2d5a3d"/>
+    <text x="170" y="177" text-anchor="middle" fill="#fff" font-family="'Noto Sans SC',sans-serif" font-size="12" font-weight="600">消防救援机构 · 暂行规定</text>
+    <rect x="290" y="154" width="220" height="36" rx="6" fill="#2d5a3d"/>
+    <text x="400" y="177" text-anchor="middle" fill="#fff" font-family="'Noto Sans SC',sans-serif" font-size="12" font-weight="600">综合行政执法局 · 简案快办</text>
+    <rect x="520" y="154" width="220" height="36" rx="6" fill="#2d5a3d"/>
+    <text x="630" y="177" text-anchor="middle" fill="#fff" font-family="'Noto Sans SC',sans-serif" font-size="12" font-weight="600">应急管理 · 地方细则</text>
+  </svg>
+</div>
+
+<!-- ═══════════════ Tabs ═══════════════ -->
+<div class="tabs" id="mainTabs">
+  <button class="tab-btn active" data-tab="tab-laws">📜 法条原文</button>
+  <button class="tab-btn" data-tab="tab-flow">🔀 程序流程图</button>
+  <button class="tab-btn" data-tab="tab-compare">📊 各地规定对比</button>
+  <button class="tab-btn" data-tab="tab-all">📋 综合视图</button>
+</div>
+
+<!-- ═══════════════ TAB 1: 法条原文 ═══════════════ -->
+<div class="tab-panel active" id="tab-laws">
+
+  <!-- 行政处罚法 -->
+  <div class="section-title"><span class="num">1</span>《中华人民共和国行政处罚法》（2021修订）</div>
+  <p class="section-desc">
+    2021年1月22日第十三届全国人大常委会第二十五次会议修订，2021年7月15日起施行。以下为涉及快速办理、简易程序、普通程序时限的核心条文。
+  </p>
+
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th style="width:10%">条文</th>
+        <th style="width:10%">所属章节</th>
+        <th style="width:52%">法条原文</th>
+        <th style="width:18%">核心要点</th>
+        <th style="width:10%">官方来源</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="article-num">第四十九条</td>
+        <td>第五章<br>行政处罚的决定</td>
+        <td class="article-text">发生重大传染病疫情等突发事件，为了控制、减轻和消除突发事件引起的社会危害，行政机关对违反突发事件应对措施的行为，依法快速、从重处罚。</td>
+        <td><span class="tag tag-yes">快速程序<br>上位法依据</span><br><span class="tag tag-warn">从重处罚</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/content/2021-01/22/content_5581990.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第五十一条</td>
+        <td>第五章<br>第二节 简易程序</td>
+        <td class="article-text">违法事实确凿并有法定依据，对公民处以二百元以下、对法人或者其他组织处以三千元以下罚款或者警告的行政处罚的，可以当场作出行政处罚决定。法律另有规定的，从其规定。</td>
+        <td><span class="tag tag-yes">简易程序条件</span><br>公民 ≤ 200元<br>法人 ≤ 3000元</td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/content/2021-01/22/content_5581990.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第五十二条</td>
+        <td>第五章<br>第二节 简易程序</td>
+        <td class="article-text">执法人员当场作出行政处罚决定的，应当向当事人出示执法证件，填写预定格式、编有号码的行政处罚决定书，并当场交付当事人。……执法人员当场作出的行政处罚决定，应当报所属行政机关备案。</td>
+        <td><span class="tag tag-yes">当场处罚<br>程序要求</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/content/2021-01/22/content_5581990.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第五十三条</td>
+        <td>第五章<br>第二节 简易程序</td>
+        <td class="article-text">对当场作出的行政处罚决定，当事人应当依照本法第六十七条至第六十九条的规定履行。</td>
+        <td>履行参照罚款执行规定</td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/content/2021-01/22/content_5581990.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第六十条</td>
+        <td>第五章<br>第三节 普通程序</td>
+        <td class="article-text">行政机关应当自行政处罚案件立案之日起<span class="hl-time">九十日内</span>作出行政处罚决定。法律、法规、规章另有规定的，从其规定。</td>
+        <td><span class="hl-time">普通程序时限：<br>立案起 90 日</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/content/2021-01/22/content_5581990.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- 公安机关办理行政案件程序规定 -->
+  <div class="section-title"><span class="num">2</span>《公安机关办理行政案件程序规定》— 第六章第二节 快速办理</div>
+  <p class="section-desc">
+    公安部令第160号（现行有效）。第六章第二节（第40–48条）为公安机关首创的"快速办理"专节，
+    是行政处罚快速办理程序最核心、最具体的制度依据。以下列明全部 9 个条文。
+  </p>
+
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th style="width:10%">条文</th>
+        <th style="width:12%">主题</th>
+        <th style="width:50%">法条原文</th>
+        <th style="width:18%">核心要点</th>
+        <th style="width:10%">官方来源</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="article-num">第四十条</td>
+        <td>快速办理<br>定义与条件</td>
+        <td class="article-text">对不适用简易程序，但<span class="hl-condition">事实清楚，违法嫌疑人自愿认错认罚，且对违法事实和法律适用没有异议</span>的行政案件，公安机关可以通过简化取证方式和审核审批手续等措施快速办理。</td>
+        <td><span class="tag tag-yes">三大条件：<br>事实清楚<br>自愿认错认罚<br>无异议</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第四十一条</td>
+        <td>排除情形</td>
+        <td class="article-text">行政案件具有下列情形之一的，不适用快速办理：<br>（一）违法嫌疑人系盲、聋、哑人，未成年人或者疑似精神病人的；<br>（二）依法应当适用听证程序的；<br>（三）可能作出<span class="hl-time">十日以上行政拘留处罚</span>的；<br>（四）其他不宜快速办理的。</td>
+        <td><span class="tag tag-no">四类排除：<br>特殊人群<br>听证程序<br>≥10日拘留<br>其他</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第四十二条</td>
+        <td>告知与同意</td>
+        <td class="article-text">快速办理行政案件前，公安机关应当<span class="hl-condition">书面告知</span>违法嫌疑人快速办理的相关规定，<span class="hl-condition">征得其同意</span>，并由其签名确认。</td>
+        <td><span class="tag tag-yes">书面告知<br>当事人同意<br>签名确认</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第四十三条</td>
+        <td>简化取证</td>
+        <td class="article-text">对符合快速办理条件的行政案件，违法嫌疑人在自行书写材料或者询问笔录中承认违法事实、认错认罚，并有<span class="hl-condition">视音频记录、电子数据、检查笔录等关键证据能够相互印证</span>的，公安机关可以不再开展其他调查取证工作。</td>
+        <td><span class="tag tag-yes">关键证据印证<br>即可定案<br>无需额外取证</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第四十四条</td>
+        <td>简化审批</td>
+        <td class="article-text">对适用快速办理的行政案件，可以由<span class="hl-condition">专兼职法制员或者办案部门负责人</span>审核后，报公安机关负责人审批。</td>
+        <td>简化审核层级</td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第四十五条</td>
+        <td>格式询问<br>笔录/录像</td>
+        <td class="article-text">对适用快速办理的行政案件，公安机关可以根据不同案件类型，使用简明扼要的格式询问笔录……<br>使用<span class="hl-condition">执法记录仪等设备对询问过程录音录像的，可以替代书面询问笔录</span>，必要时，对视听资料的关键内容和相应时间段等作文字说明。</td>
+        <td><span class="tag tag-yes">录音录像<br>可替代<br>书面笔录</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第四十六条</td>
+        <td>从轻减轻<br>口头告知</td>
+        <td class="article-text">公安机关可以根据违法行为人认错悔改、纠正违法行为、赔偿损失以及被侵害人谅解情况等情节，依法对违法行为人从轻、减轻处罚或者不予行政处罚。<br>对快速办理的行政案件，公安机关可以<span class="hl-condition">采用口头方式履行处罚前告知程序</span>……</td>
+        <td><span class="tag tag-yes">认错悔改→<br>从轻/减轻/不罚</span><br>口头告知可行</td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num" style="color:#c00;font-weight:700;">第四十七条</td>
+        <td>⏱ 办理时限</td>
+        <td class="article-text">对快速办理的行政案件，公安机关应当在违法嫌疑人<span class="hl-time">到案后四十八小时内</span>作出处理决定。</td>
+        <td><span class="hl-time" style="font-size:1rem;">⏱ 48小时<br>作出决定</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第四十八条</td>
+        <td>程序转换</td>
+        <td class="article-text">公安机关快速办理行政案件时，发现不适宜快速办理的，<span class="hl-condition">转为一般案件办理</span>。快速办理阶段依法收集的证据，可以作为定案的根据。</td>
+        <td><span class="tag tag-warn">可转普通程序<br>已取证据有效</span></td>
+        <td><a class="source-link" href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">中国政府网 ↗</a></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- 浙江省消防救援机构 -->
+  <div class="section-title"><span class="num">3</span>《浙江省消防救援机构行政案件快速办理暂行规定》</div>
+  <p class="section-desc">
+    浙消〔2024〕73号，2024年7月31日发布，2024年10月1日起实施。19条，分五章（总则、立案登记、调查取证、处理与决定、其他）。
+  </p>
+
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th style="width:10%">条文</th>
+        <th style="width:12%">主题</th>
+        <th style="width:50%">核心内容</th>
+        <th style="width:18%">要点</th>
+        <th style="width:10%">来源</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="article-num">第一条–第三条</td>
+        <td>总则</td>
+        <td class="article-text">依据《行政处罚法》《消防救援机构办理行政案件程序规定》制定。定义：不适用简易程序但<span class="hl-condition">事实清楚、当事人自愿认错认罚且无异议</span>的案件，可简化取证和审批手续快速办理。遵循依法从快、质效并重、保障权利原则。</td>
+        <td>上位法依据<br>定义与公安部一致</td>
+        <td><a class="source-link" href="http://zj.119.gov.cn/art/2024/8/1/art_1229454601_3075.html" target="_blank">浙江省消防救援总队 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第四条</td>
+        <td>排除情形</td>
+        <td class="article-text">不适用快速办理：<br>（一）对个人处<span class="hl-time">两千元以上</span>罚款的，对单位处<span class="hl-time">一万元以上</span>罚款的；<br>（二）盲聋哑人、未成年人、疑似精神病人/智力残疾人；<br>（三）依法应听证的；<br>（四）依法可能没收违法所得的；<br>（五）其他不宜的。</td>
+        <td><span class="tag tag-no">个人≥2000元<br>单位≥10000元<br>没收违法所得<br>不适用</span></td>
+        <td><a class="source-link" href="http://zj.119.gov.cn/art/2024/8/1/art_1229454601_3075.html" target="_blank">浙江省消防救援总队 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第六条–第七条</td>
+        <td>立案登记</td>
+        <td class="article-text">检查结束之日起<span class="hl-time">三日内</span>制作《立案登记表》，由消防救援机构负责人批准。应<span class="hl-condition">告知快速办理规定、征得当事人同意并签名确认</span>，不同意的转普通程序。</td>
+        <td>3日内立案<br>书面告知+同意</td>
+        <td><a class="source-link" href="http://zj.119.gov.cn/art/2024/8/1/art_1229454601_3075.html" target="_blank">浙江省消防救援总队 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第八条–第十一条</td>
+        <td>调查取证<br>（简化方式）</td>
+        <td class="article-text">四种简化取证方式：<br>① <span class="hl-condition">现场录音录像</span>替代询问笔录；<br>② 当事人或证人<span class="hl-condition">自行书写</span>材料；<br>③ <span class="hl-condition">格式化询问笔录</span>模板；<br>④ 办案区<span class="hl-condition">全程录音录像</span>。<br>电子证据采集可全过程录像+简要说明，不再制作相应笔录。关键证据相互印证即可不再开展其他调查取证。</td>
+        <td><span class="tag tag-yes">四种简化取证<br>录音录像可替代笔录<br>印证即可定案</span></td>
+        <td><a class="source-link" href="http://zj.119.gov.cn/art/2024/8/1/art_1229454601_3075.html" target="_blank">浙江省消防救援总队 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num" style="color:#c00;font-weight:700;">第十二条</td>
+        <td>⏱ 办理时限</td>
+        <td class="article-text">快速办理的行政处罚案件应当自<span class="hl-time">立案之日起七日内</span>作出处理决定。</td>
+        <td><span class="hl-time" style="font-size:1rem;">⏱ 立案起<br>7 日</span></td>
+        <td><a class="source-link" href="http://zj.119.gov.cn/art/2024/8/1/art_1229454601_3075.html" target="_blank">浙江省消防救援总队 ↗</a></td>
+      </tr>
+      <tr>
+        <td class="article-num">第十四条–第十六条</td>
+        <td>告知与转换</td>
+        <td class="article-text">可采取电子送达或口头方式履行告知程序。当事人提出陈述申辩的应如实记录；不符合或不适宜的，应<span class="hl-condition">自立案之日起七日内转为普通程序</span>。快速办理阶段依法收集的证据可作为定案根据。</td>
+        <td>口头/电子告知<br>7日内转普通程序</td>
+        <td><a class="source-link" href="http://zj.119.gov.cn/art/2024/8/1/art_1229454601_3075.html" target="_blank">浙江省消防救援总队 ↗</a></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+</div><!-- /tab-laws -->
+
+<!-- ═══════════════ TAB 2: 程序流程图 ═══════════════ -->
+<div class="tab-panel" id="tab-flow">
+
+  <div class="section-title"><span class="num">🔀</span>行政处罚程序决策流程图</div>
+  <p class="section-desc">
+    以下流程展示从案件受理到作出处理决定的完整决策路径。点击任意节点可查看详细说明。
+  </p>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-swatch" style="background:#8b1a1a;"></div> 起点/终点</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#fffef5;border:2px dashed #b8860b;"></div> 判断节点</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#fff;border:2px solid #1e405e;"></div> 程序节点</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#2d5a3d;"></div> 结束</div>
+  </div>
+
+  <div class="flowchart" id="flowchart">
+    <!-- Row 1: Start -->
+    <div class="flow-node start">
+      <div class="flow-node-title">📋 案件受理 / 发现违法线索</div>
+      <div class="flow-node-desc">行政机关依职权或依举报发现</div>
+    </div>
+
+    <div class="flow-arrow-v"></div>
+
+    <!-- Row 2: Decision 1 - 简易程序? -->
+    <div class="flow-node decision" onclick="toggleDetail('d1')">
+      <div class="flow-node-title">🔍 是否符合简易程序条件？</div>
+      <div class="flow-node-desc">《行政处罚法》第51条：公民≤200元 / 法人≤3000元 罚款或警告</div>
+    </div>
+    <div id="d1" class="collapsible-content" style="padding:8px 16px;font-size:0.85rem;color:var(--text-secondary);max-width:600px;">
+      ✅ 违法事实确凿 + 法定依据明确 + 处罚轻微 → 适用简易程序<br>
+      ❌ 超出上述条件 → 进入普通程序或快速办理判断
+    </div>
+
+    <div class="flow-split" style="margin-top:12px;">
+      <!-- Branch: Yes - 简易 -->
+      <div class="flow-branch">
+        <div class="flow-branch-label">✅ 是</div>
+        <div class="flow-arrow-v"></div>
+        <div class="flow-node procedure">
+          <div class="flow-node-title">📝 简易程序</div>
+          <div class="flow-node-desc">当场处罚：出示证件 → 填写决定书 → 当场交付 → 报备</div>
+          <div class="flow-node-desc" style="color:var(--accent);">《行政处罚法》第51-53条</div>
+        </div>
+        <div class="flow-arrow-v"></div>
+        <div class="flow-node end">
+          <div class="flow-node-title">✅ 结案</div>
+        </div>
+      </div>
+
+      <!-- Branch: No -->
+      <div class="flow-branch">
+        <div class="flow-branch-label">❌ 否</div>
+        <div class="flow-arrow-v"></div>
+
+        <!-- Decision 2: 快速办理? -->
+        <div class="flow-node decision" onclick="toggleDetail('d2')">
+          <div class="flow-node-title">🔍 是否符合快速办理条件？</div>
+          <div class="flow-node-desc">公安第40条 / 浙消第2条：事实清楚 + 自愿认错认罚 + 无异议</div>
+        </div>
+        <div id="d2" class="collapsible-content" style="padding:8px 16px;font-size:0.85rem;color:var(--text-secondary);max-width:600px;">
+          ✅ 三大条件须同时满足：<br>
+          ① 事实清楚、基本证据充分<br>
+          ② 当事人承认违法事实且无异议（书面告知+签名确认）<br>
+          ③ 对法律适用无争议<br>
+          ❌ 排除：特殊人群 / 听证程序 / 可能≥10日拘留（公安）/ 个人≥2000元或单位≥10000元罚款（消防）
+        </div>
+
+        <div class="flow-split" style="margin-top:12px;">
+          <!-- Yes: 快速办理 -->
+          <div class="flow-branch">
+            <div class="flow-branch-label">✅ 是</div>
+            <div class="flow-arrow-v"></div>
+            <div class="flow-node procedure" style="border-color:var(--accent);border-width:2px;">
+              <div class="flow-node-title">⚡ 快速办理程序</div>
+              <div class="flow-node-desc">
+                简化取证：录音录像可替代笔录<br>
+                简化审批：法制员或部门负责人审核<br>
+                口头告知可行<br>
+                <span class="hl-time" style="font-size:0.85rem;">⏱ 公安：到案后48小时内<br>⏱ 消防：立案后7日内</span>
+              </div>
+            </div>
+
+            <!-- Sub-decision: 是否适宜继续? -->
+            <div class="flow-arrow-v"></div>
+            <div class="flow-node decision" onclick="toggleDetail('d3')">
+              <div class="flow-node-title">🔍 办理中是否发现不适宜？</div>
+              <div class="flow-node-desc">公安第48条 / 浙消第16条</div>
+            </div>
+            <div id="d3" class="collapsible-content" style="padding:8px 16px;font-size:0.85rem;color:var(--text-secondary);max-width:600px;">
+              触发转换的情形：当事人翻供 / 发现新证据 / 案情复杂化 / 当事人提出陈述申辩后经审查不宜快速办理
+            </div>
+
+            <div class="flow-split" style="margin-top:8px;">
+              <div class="flow-branch">
+                <div class="flow-branch-label">❌ 不适宜</div>
+                <div class="flow-arrow-v"></div>
+                <div class="flow-node procedure" style="border-color:var(--orange);">
+                  <div class="flow-node-title">🔄 转为普通程序</div>
+                  <div class="flow-node-desc">快速阶段证据有效</div>
+                  <div class="flow-node-desc" style="color:var(--orange);">公安第48条 / 浙消第16条</div>
+                </div>
+              </div>
+              <div class="flow-branch">
+                <div class="flow-branch-label">✅ 适宜</div>
+                <div class="flow-arrow-v"></div>
+                <div class="flow-node end">
+                  <div class="flow-node-title">✅ 快速办结</div>
+                  <div class="flow-node-desc">从轻/减轻/不罚可能<br>（公安第46条）</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- No: 普通程序 -->
+          <div class="flow-branch">
+            <div class="flow-branch-label">❌ 否（直接进入）</div>
+            <div class="flow-arrow-v"></div>
+            <div class="flow-node procedure">
+              <div class="flow-node-title">📂 普通程序</div>
+              <div class="flow-node-desc">
+                立案 → 调查取证 → 告知 →<br>
+                审核 → 审批 → 决定 → 送达<br>
+                <span class="hl-time" style="font-size:0.85rem;">⏱ 立案起90日内</span>
+              </div>
+              <div class="flow-node-desc" style="color:var(--text-muted);">《行政处罚法》第54-62条</div>
+            </div>
+            <div class="flow-arrow-v"></div>
+            <div class="flow-node end">
+              <div class="flow-node-title">✅ 普通办结</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:32px;">
+    <div class="card-title" style="margin-bottom:16px;">⏱ 三种程序时限对比</div>
+    <div class="table-wrap">
+    <table style="min-width:600px;">
+      <thead>
+        <tr><th>程序类型</th><th>时限规定</th><th>法律依据</th><th>适用场景</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tag tag-yes">简易程序</span></td>
+          <td><span class="hl-time">当场作出决定</span></td>
+          <td>《行政处罚法》第51条</td>
+          <td>公民≤200元 / 法人≤3000元罚款或警告</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-warn">快速办理（公安）</span></td>
+          <td><span class="hl-time">到案后 48 小时</span></td>
+          <td>《公安机关办理行政案件程序规定》第47条</td>
+          <td>事实清楚、认错认罚、无异议，非特殊人群，不适用听证</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-warn">快速办理（消防）</span></td>
+          <td><span class="hl-time">立案后 7 日</span></td>
+          <td>浙消〔2024〕73号 第12条</td>
+          <td>同上 + 个人＜2000元 / 单位＜10000元</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-no">普通程序</span></td>
+          <td><span class="hl-time">立案后 90 日</span></td>
+          <td>《行政处罚法》第60条</td>
+          <td>不适用简易程序或快速办理的所有案件</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+</div><!-- /tab-flow -->
+
+<!-- ═══════════════ TAB 3: 各地规定对比 ═══════════════ -->
+<div class="tab-panel" id="tab-compare">
+
+  <div class="section-title"><span class="num">📊</span>各地 / 各部门快速办理规定对比</div>
+  <p class="section-desc">
+    下表对比公安部规章与各地行政机关实施细则在适用范围、排除情形、办理时限、简化方式等维度的异同。
+  </p>
+
+  <div class="table-wrap">
+  <table class="comparison-table">
+    <thead>
+      <tr>
+        <th style="width:14%">对比维度</th>
+        <th style="width:22%">公安部<br><small>《公安机关办理行政案件程序规定》<br>第40-48条</small></th>
+        <th style="width:22%">浙江省消防救援<br><small>浙消〔2024〕73号</small></th>
+        <th style="width:22%">杭州市综合行政执法<br><small>杭综法〔2024〕14号</small></th>
+        <th style="width:20%">温州市综合行政执法<br><small>温综法发〔2024〕80号</small></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>适用条件</td>
+        <td>事实清楚 + 自愿认错认罚 + 无异议<br><span class="tag tag-yes">（三要件）</span></td>
+        <td>同公安部三要件<br><span class="tag tag-yes">一致</span></td>
+        <td>同三要件 + 案情简单<br><span class="tag tag-yes">一致</span></td>
+        <td>同三要件 + 基本事实清楚、基本证据充分<br><span class="tag tag-yes">一致</span></td>
+      </tr>
+      <tr>
+        <td>金额排除</td>
+        <td>未规定金额<br>（以拘留期限为界）</td>
+        <td>个人 <span style="color:#c00;">≥2000元</span><br>单位 <span style="color:#c00;">≥10000元</span></td>
+        <td>个人 <span style="color:#c00;">≥2000元</span><br>单位 <span style="color:#c00;">≥10000元</span></td>
+        <td>个人 <span style="color:#c00;">≥2000元</span><br>单位 <span style="color:#c00;">≥10000元</span></td>
+      </tr>
+      <tr>
+        <td>人身罚排除</td>
+        <td><span style="color:#c00;">≥10日行政拘留</span></td>
+        <td>无行政拘留权限<br><span style="color:var(--text-muted);">（不适用）</span></td>
+        <td>无行政拘留权限<br><span style="color:var(--text-muted);">（不适用）</span></td>
+        <td>无行政拘留权限<br><span style="color:var(--text-muted);">（不适用）</span></td>
+      </tr>
+      <tr>
+        <td>特殊人群排除</td>
+        <td>盲聋哑、未成年人、疑似精神病人</td>
+        <td>同 + <span style="color:#c00;">智力残疾人</span></td>
+        <td>盲聋哑、未成年人、疑似精神病人</td>
+        <td>盲聋哑、未成年人、疑似精神病人</td>
+      </tr>
+      <tr>
+        <td>听证排除</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="check">✓</span></td>
+        <td><span class="check">✓</span></td>
+        <td><span class="check">✓</span></td>
+      </tr>
+      <tr>
+        <td>没收违法所得排除</td>
+        <td>未明确</td>
+        <td><span style="color:#c00;">排除</span></td>
+        <td>未明确</td>
+        <td>未明确</td>
+      </tr>
+      <tr>
+        <td style="background:#fffde8;">⏱ 办理时限</td>
+        <td style="background:#fffde8;"><span class="hl-time">到案后<br>48 小时</span></td>
+        <td style="background:#fffde8;"><span class="hl-time">立案后<br>7 日</span></td>
+        <td style="background:#fffde8;"><span class="hl-time">原则上<br>30 日</span></td>
+        <td style="background:#fffde8;"><span class="hl-time">立案后<br>7 个工作日</span></td>
+      </tr>
+      <tr>
+        <td>告知方式</td>
+        <td>书面告知 + 签名确认</td>
+        <td>书面告知 + 权利义务告知书签名</td>
+        <td>书面告知 + 签名确认</td>
+        <td>书面告知 + 签名确认</td>
+      </tr>
+      <tr>
+        <td>简化取证</td>
+        <td>录音录像替代笔录<br>格式询问笔录<br>自行书写材料<br>关键证据印证即可</td>
+        <td>四种方式（更细化）<br>①现场录像 ②自行书写<br>③格式化模板 ④全程录像<br>电子证据可全过程录像</td>
+        <td>录音录像替代笔录<br>格式询问笔录<br>自行书写材料</td>
+        <td>录音录像替代笔录<br>格式询问笔录<br>自行书写材料</td>
+      </tr>
+      <tr>
+        <td>简化审批</td>
+        <td>法制员或部门负责人审核<br>→ 公安机关负责人审批</td>
+        <td>法制审核<br>→ 消防救援机构负责人审批</td>
+        <td>法制审核<br>→ 机关负责人审批</td>
+        <td>法制审核<br>→ 机关负责人审批</td>
+      </tr>
+      <tr>
+        <td>程序转换时限</td>
+        <td>未明确具体时限</td>
+        <td><span class="hl-time">立案后 7 日内</span></td>
+        <td>发现不适宜时<br>及时转换</td>
+        <td>发现不适宜时<br>及时转换</td>
+      </tr>
+      <tr>
+        <td>从轻/减轻</td>
+        <td><span class="check">✓</span> 认错悔改、纠正、赔偿、谅解</td>
+        <td><span class="check">✓</span> 认错悔改、主动纠正</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="check">✓</span></td>
+      </tr>
+      <tr>
+        <td>文书文号</td>
+        <td>公安部令第160号</td>
+        <td>浙消〔2024〕73号</td>
+        <td>杭综法〔2024〕14号</td>
+        <td>温综法发〔2024〕80号</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="card-title" style="margin-bottom:12px;">📋 其他已出台快速办理规定的地方/部门（不完全列举）</div>
+    <div class="table-wrap">
+    <table style="min-width:600px;">
+      <thead>
+        <tr><th>地区/部门</th><th>文件名称</th><th>文号</th><th>发布时间</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>丽水市综合行政执法局</td><td>关于推广"简案快办"的实施意见（试行）</td><td>丽综执〔2024〕54号</td><td>2024年</td></tr>
+        <tr><td>舟山市普陀区综合行政执法局</td><td>"简案快办"程序规定（试行）</td><td>—</td><td>2024年4月26日</td></tr>
+        <tr><td>金华市磐安县综合行政执法局</td><td>行政案件简案快办程序规定</td><td>磐执〔2023〕35号</td><td>2023年</td></tr>
+        <tr><td>温州市瓯海区应急管理局</td><td>行政案件简案快办程序规定（试行）</td><td>—</td><td>2024年1月1日实施</td></tr>
+        <tr><td>杭州市萧山区综合行政执法局</td><td>"简案快办"工作规范</td><td>—</td><td>2024年</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+</div><!-- /tab-compare -->
+
+<!-- ═══════════════ TAB 4: 综合视图 ═══════════════ -->
+<div class="tab-panel" id="tab-all">
+  <p class="section-desc" style="margin-top:16px;">同时展示法条原文、程序流程和各地对比，适合全面浏览和打印。</p>
+
+  <div class="section-title"><span class="num">A</span>核心法条速查卡</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:32px;">
+    <div class="card" style="margin:0;">
+      <div class="card-header"><div class="card-title">⚡ 快速办理定义</div><span class="card-badge badge-law">《行政处罚法》第49条</span></div>
+      <p class="article-text" style="margin:0;">发生重大传染病疫情等突发事件……行政机关对违反突发事件应对措施的行为，依法<span style="color:var(--accent);font-weight:700;">快速、从重</span>处罚。</p>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-header"><div class="card-title">🔰 简易程序门槛</div><span class="card-badge badge-law">《行政处罚法》第51条</span></div>
+      <p style="margin:0;">公民 ≤ <span style="font-size:1.2rem;font-weight:700;color:var(--accent);">200</span> 元<br>法人 ≤ <span style="font-size:1.2rem;font-weight:700;color:var(--accent);">3,000</span> 元<br>或警告</p>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-header"><div class="card-title">⏱ 普通程序时限</div><span class="card-badge badge-law">《行政处罚法》第60条</span></div>
+      <p style="margin:0;">立案后 <span style="font-size:1.5rem;font-weight:700;color:var(--accent);">90</span> 日内</p>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-header"><div class="card-title">🚔 公安快速办理时限</div><span class="card-badge badge-dept">公安程序规定 第47条</span></div>
+      <p style="margin:0;">到案后 <span style="font-size:1.5rem;font-weight:700;color:#c00;">48</span> 小时内</p>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-header"><div class="card-title">🚒 消防快速办理时限</div><span class="card-badge badge-local">浙消〔2024〕73号 第12条</span></div>
+      <p style="margin:0;">立案后 <span style="font-size:1.5rem;font-weight:700;color:#c00;">7</span> 日内</p>
+    </div>
+  </div>
+
+  <div class="section-title"><span class="num">B</span>三类程序对比一览</div>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>维度</th><th>简易程序</th><th>⚡ 快速办理</th><th>普通程序</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>法律依据</td><td>《行政处罚法》第51-53条</td><td>公安第40-48条 + 各地细则</td><td>《行政处罚法》第54-62条</td></tr>
+      <tr><td>核心条件</td><td>公民≤200元 / 法人≤3000元 或警告</td><td>事实清楚 + 认错认罚 + 无异议</td><td>不适用简易或快速办理</td></tr>
+      <tr><td>办理时限</td><td>当场</td><td>48小时（公安）/ 7日（消防）</td><td>90日</td></tr>
+      <tr><td>调查取证</td><td>当场作出</td><td>简化：录音录像可替代笔录</td><td>完整调查取证程序</td></tr>
+      <tr><td>告知程序</td><td>当场口头告知</td><td>书面告知+签名 / 可口头履行</td><td>书面告知</td></tr>
+      <tr><td>审批层级</td><td>事后备案</td><td>法制员/部门负责人 → 机关负责人</td><td>完整逐级审批</td></tr>
+      <tr><td>从轻情节</td><td>—</td><td>认错悔改、纠正、赔偿、谅解 → 从轻/减轻/不罚</td><td>依法认定</td></tr>
+      <tr><td>程序转换</td><td>—</td><td>可转普通程序，已取证据有效</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div><!-- /tab-all -->
+
+<!-- ═══════════════ FOOTNOTES ═══════════════ -->
+<div class="footnotes">
+  <h4>📚 官方来源索引（均可公开访问验证）</h4>
+  <ol>
+    <li>《中华人民共和国行政处罚法》（2021修订） — 中国政府网：<a href="https://www.gov.cn/zhengce/content/2021-01/22/content_5581990.htm" target="_blank">https://www.gov.cn/zhengce/content/2021-01/22/content_5581990.htm</a></li>
+    <li>《公安机关办理行政案件程序规定》（第六章第二节 第40-48条） — 中国政府网：<a href="https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm" target="_blank">https://www.gov.cn/zhengce/2021-12/25/content_5712865.htm</a>；公安部官网：<a href="https://app.mps.gov.cn/gdnps/zc/content.jsp?id=8279297" target="_blank">https://app.mps.gov.cn/gdnps/zc/content.jsp?id=8279297</a></li>
+    <li>《浙江省消防救援机构行政案件快速办理暂行规定》（浙消〔2024〕73号） — 浙江省消防救援总队官网：<a href="http://zj.119.gov.cn/art/2024/8/1/art_1229454601_3075.html" target="_blank">http://zj.119.gov.cn/art/2024/8/1/art_1229454601_3075.html</a></li>
+    <li>《杭州市综合行政执法局"简案快办"工作规范》（杭综法〔2024〕14号） — 杭州市人民政府官网公开</li>
+    <li>《温州市综合行政执法简单普通程序案件快速办理工作实施意见》（温综法发〔2024〕80号） — 温州市人民政府官网公开</li>
+    <li>《丽水市综合行政执法局关于推广"简案快办"的实施意见（试行）》（丽综执〔2024〕54号）</li>
+    <li>《磐安县综合行政执法局行政案件简案快办程序规定》（磐执〔2023〕35号）</li>
+    <li>《温州市瓯海区应急管理局行政案件简案快办程序规定（试行）》 — 2024年1月1日实施</li>
+  </ol>
+  <p style="margin-top:12px;font-style:italic;">
+    ⚠️ 注意：各地实施细则可能随政策调整而更新，引用时请以官方最新公布版本为准。
+    本汇编整理截止至2024年10月，所有条文均源自公开发布的官方文件。
+  </p>
+</div>
+
+</div><!-- /container -->
+
+<footer>
+  <p>行政处罚快速办理程序 · 法条与规定汇编 | 数据来源：全国人大 · 公安部 · 各地行政机关公开文件 | 整理时间：2024年10月</p>
+  <p style="margin-top:4px;">本汇编仅供法律研究参考，不构成法律意见。具体适用请以官方最新公布文本为准。</p>
+</footer>
+
+<script>
+// ── Tab switching ──
+document.getElementById('mainTabs').addEventListener('click', function(e) {
+  if (!e.target.classList.contains('tab-btn')) return;
+  var tabId = e.target.dataset.tab;
+
+  // Update buttons
+  this.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+  e.target.classList.add('active');
+
+  // Update panels
+  document.querySelectorAll('.tab-panel').forEach(function(p) { p.classList.remove('active'); });
+  var panel = document.getElementById(tabId);
+  if (panel) panel.classList.add('active');
+});
+
+// ── Collapsible detail toggle on flowchart ──
+window.toggleDetail = function(id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.classList.toggle('open');
+};
+
+// ── Keyboard navigation for tabs ──
+document.addEventListener('keydown', function(e) {
+  if (e.key === '1' && e.metaKey) {
+    e.preventDefault();
+    document.querySelector('[data-tab="tab-laws"]').click();
+  } else if (e.key === '2' && e.metaKey) {
+    e.preventDefault();
+    document.querySelector('[data-tab="tab-flow"]').click();
+  } else if (e.key === '3' && e.metaKey) {
+    e.preventDefault();
+    document.querySelector('[data-tab="tab-compare"]').click();
+  } else if (e.key === '4' && e.metaKey) {
+    e.preventDefault();
+    document.querySelector('[data-tab="tab-all"]').click();
+  }
+});
+</script>
+
+</body>
+</html>
